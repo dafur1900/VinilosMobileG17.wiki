@@ -1,9 +1,9 @@
 | Id 	|  Nombre	| Resumen	| Responsable	| Revisor	|
 |-------|----------------|-------------------|-----------------------|---------------|
-|  [**HU001**](HU001)     | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Juan Manuel Bermúdez | Gerardo Orozco|
-|  [**HU002**](HU002)     | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él | Juan Manuel Bermúdez	| Gerardo Orozco | 
-| [**HU003**](HU003) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan| Gerardo Orozco | Juan Manuel Bermúdez|
-| [**HU004**](HU004)  | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar informacion sobre él| Gerardo Orozco | Juan Manuel Bermúdez|
+|  [**HU001**](HU001)     | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Jhoan Sarmiento | Daniel Felipe Urrego|
+|  [**HU002**](HU002)     | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la informacion sobre él | Jhoan Sarmiento	| Daniel Felipe Urrego | 
+| [**HU003**](HU003) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan| Daniel Felipe Urrego | Jhoan Sarmiento|
+| [**HU004**](HU004)  | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar informacion sobre él| Daniel Felipe Urrego | Jhoan Sarmiento|
 | [**HU005**](HU005)     | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Daniel Felipe Urrego | Jhoan Sarmiento|
 | [**HU006**](HU006)     | Consultar la informacion detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Daniel Felipe Urrego | Jhoan Sarmiento|
 | [**HU007**](HU007)      | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Jhoan Sarmiento | Daniel Felipe Urrego|
