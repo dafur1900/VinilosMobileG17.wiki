@@ -25,3 +25,6 @@ https://www.figma.com/proto/NCFYM5rytKVSuno3fbQWzT/App-moviles-musica?node-id=0-
 
 ## Wireframes
 https://www.figma.com/design/NCFYM5rytKVSuno3fbQWzT/App-moviles-musica?node-id=0-1&t=UKE2zjPjq6GrIh7H-1
+
+## Retrospectiva
+https://miro.com/app/board/uXjVIBKgBK0=/?share_link_id=568804546576
