@@ -20,7 +20,8 @@ La finalidad es proporcionar una experiencia rica e interactiva que permita a lo
 | [**HU015**](HU015)    | Agregar artistas favoritos| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios  conozcan mis gustos musicales | Diego Niño | Daniel Felipe Urrego|
 
 
-* [Prototipo navegable]
-(https://www.figma.com/proto/NCFYM5rytKVSuno3fbQWzT/App-moviles-musica?node-id=0-1&t=UKE2zjPjq6GrIh7H-1)
-* [Wireframes]
-(https://www.figma.com/design/NCFYM5rytKVSuno3fbQWzT/App-moviles-musica?node-id=0-1&t=UKE2zjPjq6GrIh7H-1)
+## Prototipo navegable
+https://www.figma.com/proto/NCFYM5rytKVSuno3fbQWzT/App-moviles-musica?node-id=0-1&t=UKE2zjPjq6GrIh7H-1
+
+## Wireframes
+https://www.figma.com/design/NCFYM5rytKVSuno3fbQWzT/App-moviles-musica?node-id=0-1&t=UKE2zjPjq6GrIh7H-1
