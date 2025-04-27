@@ -1,10 +1,8 @@
 #### Incepción
 * [Incepción](Incepción)
-* [Historias de Usuario](Historias-de-Usuario)
 
 #### Documentación proyecto
-* [Prototipo navegable](https://www.figma.com/proto/NCFYM5rytKVSuno3fbQWzT/App-moviles-musica?node-id=0-1&t=UKE2zjPjq6GrIh7H-1)
-* [Wireframes](https://www.figma.com/design/NCFYM5rytKVSuno3fbQWzT/App-moviles-musica?node-id=0-1&t=UKE2zjPjq6GrIh7H-1)
+
 * [Diseño Arquitectónico](https://uniandes-my.sharepoint.com/:b:/g/personal/da_ninoa1_uniandes_edu_co/ESqBrP7M_NJIhsljUHL8fkoBuAQmRMuuuxN9QGgRzaCdLw?e=iDjMGP)
 -------------
 #### Sprint 1
