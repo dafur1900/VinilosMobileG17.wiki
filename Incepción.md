@@ -1,7 +1,10 @@
-Descripción
+# VynilMobile / VinilosMobile
+
 El listado de historias de usuario a continuación tiene como objetivo describir las funcionalidades de interés para el grupo en el márco del desarrollo de una aplicación móvil donde los usuarios, tanto visitantes como coleccionistas, puedan explorar y compartir información detallada sobre álbumes, artistas y otros coleccionistas. 
 
 La finalidad es proporcionar una experiencia rica e interactiva que permita a los visitantes descubrir nuevos contenidos musicales, y a los coleccionistas agregar y compartir sus gustos y preferencias de una manera accesible y organizada. La aplicación móvil **VynilMobile** busca fomentar una comunidad donde la pasión por la música pueda ser compartida
+
+## Listado de Historias de Usuario
 
 | Id 	|  Nombre	| Resumen	| Responsable	| Revisor	|
 |-------|----------------|-------------------|-----------------------|---------------|
