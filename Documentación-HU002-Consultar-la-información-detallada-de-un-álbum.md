@@ -22,20 +22,23 @@ Pruebas de Interfaz de Usuario (UI): Utilizaremos Espresso para interactuar con 
 **Verificación de la navegación al detalle del álbum:**
 
 **Pasos:**
-Abrir la aplicación.
-Visualizar la lista de álbumes.
-Seleccionar un álbum específico de la lista.
+1. Abrir la aplicación.\n
+2. Visualizar la lista de álbumes.\n
+3. Seleccionar un álbum específico de la lista.\n
+
 **Resultado Esperado:** Se debe navegar a la pantalla de detalle del álbum seleccionado.
 
 **Verificación de la información básica del álbum:**
 
 **Pasos:**
 Navegar a la pantalla de detalle de un álbum (como en el caso de prueba anterior).
+
 **Resultado Esperado:** La pantalla de detalle debe mostrar el título, el artista y el año de lanzamiento del álbum.
 
 **Verificación de la lista de canciones:**
 **Pasos:**
 Navegar a la pantalla de detalle de un álbum.
+
 **Resultado Esperado:** La pantalla de detalle debe mostrar una lista de las canciones del álbum (si la información está disponible).
 
 **Verificación del botón de retroceso:**
@@ -43,10 +46,12 @@ Navegar a la pantalla de detalle de un álbum.
 **Pasos:**
 Navegar a la pantalla de detalle de un álbum.
 Presionar el botón para volver a la lista de álbumes.
+
 **Resultado Esperado: **Se debe volver a la pantalla que muestra la lista de álbumes.
 
 **Verificación de la visualización de la portada (si existe):**
 
 **Pasos:**
 Navegar a la pantalla de detalle de un álbum que tiene una portada asociada.
+
 **Resultado Esperado:** La portada del álbum debe ser visible en la pantalla de detalle.
