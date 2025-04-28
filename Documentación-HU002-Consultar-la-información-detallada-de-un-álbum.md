@@ -4,7 +4,8 @@ Nombre: Consultar la información detallada de un álbum
 
 **Como** usuario visitante **quiero** ver el detalle de un álbum **para** ampliar la información sobre él
 
-Criterios de Aceptación:
+**Criterios de Aceptación:**
+
 **CA01:** Al seleccionar un álbum de la lista, se debe mostrar una pantalla con la información detallada del álbum.
 
 **CA02:** La información detallada del álbum debe incluir al menos el título, el artista, el año de lanzamiento y la lista de canciones.
