@@ -1,18 +1,18 @@
-Id: HU02
+**Id:** HU02
 
-Nombre: Consultar la información detallada de un álbum
+**Nombre:** Consultar la información detallada de un álbum
 
 **Como** usuario visitante **quiero** ver el detalle de un álbum **para** ampliar la información sobre él
 
 **Criterios de Aceptación:**
 
-**CA01:** Al seleccionar un álbum de la lista, se debe mostrar una pantalla con la información detallada del álbum.
+**CA01:** Debe mostrarse la portada del álbum en la parte superior de la pantalla.
 
-**CA02:** La información detallada del álbum debe incluir al menos el título, el artista, el año de lanzamiento y la lista de canciones.
+**CA02:** Debe incluirse el nombre del álbum, el artista, la fecha de lanzamiento y el número de canciones.
 
-**CA03:** La pantalla de detalle debe ofrecer una opción para volver a la lista de álbumes.
+**CA03:** Se debe mostrar la lista de canciones del álbum.
 
-**CA04:** Si la información del álbum incluye una portada, esta debe mostrarse en la pantalla de detalle.
+**CA04:** Debe incluirse un botón para regresar al catálogo de álbumes.
 
 **Estrategia de Pruebas**
 Nuestra estrategia de pruebas para esta historia de usuario se centrará en verificar que la funcionalidad de visualización del detalle de un álbum se implemente correctamente y cumpla con los criterios de aceptación definidos. Utilizaremos pruebas de interfaz de usuario (UI) con Espresso para simular las interacciones del usuario y verificar el comportamiento de la aplicación.
