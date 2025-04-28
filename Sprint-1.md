@@ -9,3 +9,5 @@
 
 [HU003](https://github.com/dafur1900/VinilosMobileG17/wiki/HU003)
 
+## Backend URL empleado para desarrollo
+[BackEnd](http://backvynils-production-704a.up.railway.app/)
