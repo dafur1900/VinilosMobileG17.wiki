@@ -47,7 +47,7 @@ Pruebas de Interfaz de Usuario (UI): Utilizaremos Espresso para interactuar con 
 1. Navegar a la pantalla de detalle de un álbum.
 2. Presionar el botón para volver a la lista de álbumes.
 
-**Resultado Esperado: **Se debe volver a la pantalla que muestra la lista de álbumes.
+**Resultado Esperado:** Se debe volver a la pantalla que muestra la lista de álbumes.
 
 **Verificación de la visualización de la portada (si existe):**
 
