@@ -24,7 +24,7 @@ La estrategia de pruebas para esta historia de usuario se centrará en verificar
 
 **Niveles de Prueba:**
 
-**Pruebas de Interfaz de Usuario (UI): **
+**Pruebas de Interfaz de Usuario (UI):**
 Utilizaremos Espresso para interactuar con la interfaz de usuario de la aplicación y verificar que al seleccionar un artista de la lista, se navegue correctamente a la pantalla de detalle y que la información (foto, nombre, datos personales, biografía y botón de volver) se muestre como se espera.
 
 **Casos de Prueba:**
