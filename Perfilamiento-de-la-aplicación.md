@@ -1,1 +1,1 @@
-[Descargue aquí el informe del perfilamiento de la aplicación.](https://uniandes-my.sharepoint.com/:w:/g/personal/da_ninoa1_uniandes_edu_co/EfBvxEY_3SFFm0TZHgQI45YBEllW9dGFJiWHF13p2dOXlw?e=B1P4wk)
+[Descargue aquí el informe del perfilamiento de la aplicación.](https://uniandes-my.sharepoint.com/:b:/g/personal/da_ninoa1_uniandes_edu_co/EY4uorF5vhtPnUuz6wcUv1cBXAaCVXOFZxODZqcjIcejlg?e=KvrsfH)
