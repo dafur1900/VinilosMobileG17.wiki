@@ -1,0 +1,1 @@
+Perfilamiento de la aplicación[https://github.com/dafur1900/VinilosMobileG17/wiki/Perfilamiento-de-la-aplicaci%C3%B3n]
