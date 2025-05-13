@@ -5,7 +5,7 @@
 [Enlace a documento](https://drive.google.com/file/d/156M07DamDSUurAK-PZV9sTYAXT3dwy1L/view?usp=sharing)
 
 # Estrategia de pruebas
-[Enlace a documento](https://drive.google.com/file/d/1Vo-X5ee0pONnogeUILeGjFLC8BSFdVu-/view?usp=sharing)
+[Enlace a documento](https://drive.google.com/file/d/1zWT2DQ5s2EfGa__k1qRNn3IDyC-854uq/view?usp=sharing)
 
 # Descripción pruebas
 [HU001](https://github.com/dafur1900/VinilosMobileG17/wiki/HU001)
