@@ -1,3 +1,6 @@
+# Reuniones de equipo
+[Evidencia reuniones](Evidencia-reuniones)
+
 # Diseño arquitectónico
 [Enlace a documento](https://drive.google.com/file/d/156M07DamDSUurAK-PZV9sTYAXT3dwy1L/view?usp=sharing)
 
