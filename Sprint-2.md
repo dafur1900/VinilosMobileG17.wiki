@@ -9,9 +9,22 @@ Para este sprint se mantuvieron las mismas estimaciones realizadas desde la fase
 
 [HU004](https://github.com/dafur1900/VinilosMobileG17/wiki/HU004)
 
-
 ## Gráfica de velocidad - Burndown chart
 ![image](https://github.com/user-attachments/assets/696e81f3-a75a-4adb-91c7-0b87e4b59523)
 
 ## Retrospectiva
 https://miro.com/app/board/uXjVIBKgBK0=/?share_link_id=725954937363
+
+# Diseño arquitectónico
+[Enlace a documento](https://drive.google.com/file/d/156M07DamDSUurAK-PZV9sTYAXT3dwy1L/view?usp=sharing)
+
+# Estrategia de pruebas
+[Enlace a documento](https://drive.google.com/file/d/1Vo-X5ee0pONnogeUILeGjFLC8BSFdVu-/view?usp=sharing)
+
+# Descripción pruebas
+[HU001](https://github.com/dafur1900/VinilosMobileG17/wiki/HU001)
+
+[HU003](https://github.com/dafur1900/VinilosMobileG17/wiki/HU003)
+
+## Backend URL empleado para desarrollo
+[BackEnd](http://backvynils-production-704a.up.railway.app/)
