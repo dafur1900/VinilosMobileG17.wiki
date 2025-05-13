@@ -19,7 +19,7 @@ https://miro.com/app/board/uXjVIBKgBK0=/?share_link_id=725954937363
 [Enlace a documento](https://drive.google.com/file/d/156M07DamDSUurAK-PZV9sTYAXT3dwy1L/view?usp=sharing)
 
 # Estrategia de pruebas
-[Enlace a documento](https://drive.google.com/file/d/1Vo-X5ee0pONnogeUILeGjFLC8BSFdVu-/view?usp=sharing)
+[Enlace a documento](https://drive.google.com/file/d/1RCYiYsNAFm06MPjWDKGX8hF80Fj8nIan/view?usp=sharing)
 
 # Descripción pruebas
 [HU001](https://github.com/dafur1900/VinilosMobileG17/wiki/HU001)
