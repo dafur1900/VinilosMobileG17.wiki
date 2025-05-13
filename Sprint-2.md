@@ -27,7 +27,7 @@ https://miro.com/app/board/uXjVIBKgBK0=/?share_link_id=725954937363
 [HU003](https://github.com/dafur1900/VinilosMobileG17/wiki/HU003)
 
 # Informe perfilamiento
-[perfilamiento](https://drive.google.com/file/d/1KomSjmvtl7iaUjkL7wmy1H-uRiSvWM1b/view?usp=sharing)
+[Perfilamiento](https://drive.google.com/file/d/1KomSjmvtl7iaUjkL7wmy1H-uRiSvWM1b/view?usp=sharing)
 
 ## Backend URL empleado para desarrollo
 [BackEnd](http://backvynils-production-704a.up.railway.app/)
