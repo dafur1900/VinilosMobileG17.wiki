@@ -1,13 +1,12 @@
 # Reuniones del equipo
-
 **Semana 6 - Lunes 02 de mayo**
 **Semana 7 - Lunes 09 de mayo**
 **Sprint planning**
 
 Para este sprint se mantuvieron las mismas estimaciones realizadas desde la fase inception, sin embargo, se hizo una nueva asignación de responsables. Las historias que se van a asumir en esta iteración son las siguientes:
 
-.HU002
-.HU004
+[HU002](https://github.com/dafur1900/VinilosMobileG17/wiki/HU002)
+[HU004](https://github.com/dafur1900/VinilosMobileG17/wiki/HU004)
 
 
 ## Gráfica de velocidad - Burndown chart
