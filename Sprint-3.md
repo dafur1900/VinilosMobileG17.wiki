@@ -13,6 +13,8 @@ Para este sprint las siguientes historias:
 En el transcurso del sprint se replantearon los alcances debido a la complejidad de las historias de usuario por eso podemos observar en la segunda semana un aumento en los puntos de historias por desarrollar, se optó por seleccionar hu mas independientes para facilitar la distribución de actividades. 
 
 ## Retrospectiva
+![image](https://github.com/user-attachments/assets/2355e6cd-6b69-4319-8fd2-f91d344869ee)
+
 https://miro.com/app/board/uXjVIzv50dk=/?share_link_id=357346716843
 
 Se han cumplido en su mayoría los compromisos y mejoras propuestos en el transcurso de los sprint sin embargo hemos tenido dificultades para sincronizar algunas tareas pendientes por compromisos laborales. 
