@@ -9,7 +9,8 @@ Para este sprint las siguientes historias:
 [HU006](https://github.com/dafur1900/VinilosMobileG17/wiki/HU006)
 
 ## Gráfica de velocidad - Burndown chart
-
+![image](https://github.com/user-attachments/assets/e75bf652-c2fd-47ec-bee9-d5498769dc33)
+En el transcurso del sprint se replantearon los alcances debido a la complejidad de las historias de usuario por eso podemos observar en la segunda semana un aumento en los puntos de historias por desarrollar, se optó por seleccionar hu mas independientes para facilitar la distribución de actividades. 
 
 ## Retrospectiva
 https://miro.com/app/board/uXjVIzv50dk=/?share_link_id=357346716843
