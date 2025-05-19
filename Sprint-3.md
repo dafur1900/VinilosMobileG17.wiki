@@ -14,6 +14,7 @@ En el transcurso del sprint se replantearon los alcances debido a la complejidad
 
 ## Retrospectiva
 https://miro.com/app/board/uXjVIzv50dk=/?share_link_id=357346716843
+
 Se han cumplido en su mayoría los compromisos y mejoras propuestos en el transcurso de los sprint sin embargo hemos tenido dificultades para sincronizar algunas tareas pendientes por compromisos laborales. 
 
 # Diseño arquitectónico
