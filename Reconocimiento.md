@@ -1,6 +1,6 @@
 **# Resultados pruebas de reconocimiento**
 
-Para realizar la ejecución de las pruebas de reconocimiento se utilizó la herramienta Test Lab de Firebase. Una vez finalizado el desarrollo con todos los temas de accesibilidad, micro optimizaciones y buenas prácticas de desempeño, se generó el archivo apk que posteriormente se cargó en la herramienta Test Lab para que realizara las repesectivas pruebas. A continuación se presentan los resultados obtenidos
+Para realizar la ejecución de las pruebas de reconocimiento se utilizó la herramienta Test Lab de Firebase. Una vez finalizado el desarrollo con todos los temas de accesibilidad, micro optimizaciones y buenas prácticas de desempeño, se generó el archivo apk que posteriormente se cargó en la herramienta Test Lab para que realizara las respectivas pruebas. A continuación se presentan los resultados obtenidos
 
 ## Estadísticas de rastreo
 * Duración: 3m 32s
@@ -35,7 +35,7 @@ A continuación se muestra un resumen del informe de accesibilidad obtenido en T
 ![image](https://github.com/user-attachments/assets/2b6d6754-bca2-41a5-9e70-cd5b3c503fec)
 
 ## Conclusiones
-Finalmente, se puede concluir que luego de las pruebas de reconocimiento realizadas no se encontró ni se reportó ningún error de funcionamiento en el aplicativo. Por otra parte, los problemas obtenidos en accesibilidad con el date picker de Android, se reportó como bug.
+Finalmente, se puede concluir que luego de las pruebas de reconocimiento realizadas no se encontró ni se reportó ningún error de funcionamiento en el aplicativo.
 
 
 
