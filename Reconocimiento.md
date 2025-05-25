@@ -20,7 +20,7 @@ Test Lab, también da un reporte de desempeño del aplicativo mientras se realiz
 ![image](https://github.com/user-attachments/assets/040f8c1f-3461-4c7d-89af-e842a1affdb7)
 
 ## Accesibilidad
-Por último, se presentó un informe de accesibilidad donde se encontraron algunos hallazgos a tener en cuenta. El informe se divide en categorías según la criticidad de los problemas, encontrando así 3 problemas en la categoría de Advertencias a los cuales se les debería dar mayor prioridad. Estos problemas encontrados, se reportaron como bugs para una próxima etapa del proyecto.
+Por último, se presentó un informe de accesibilidad donde se encontraron algunos hallazgos a tener en cuenta. El informe se divide en categorías según la criticidad de los problemas, encontrando así 3 problemas en la categoría de Advertencias a los cuales se les debería dar mayor prioridad. Estos problemas encontrados, se reportaron como bugs para una próxima etapa del proyecto. Ademas en la raiz del poryecto en la carpeta 2 se encuentran las evidencias de otra herramienta que se uso Accesibility Scanner de google para ello se isntalo en el emulador, ahi de pueden ver a detalle los hallazgos.
 
 A continuación se muestra un resumen del informe de accesibilidad obtenido en Test Lab
 
