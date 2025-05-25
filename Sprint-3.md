@@ -36,5 +36,8 @@ Se han cumplido en su mayoría los compromisos y mejoras propuestos en el transc
 # Resultados pruebas de reconocimiento y accesibilidad
 [Reconocimiento](reconocimiento)
 
+# Resultados de pruebas manuales y e2e Espresso
+[Informe e2e](https://docs.google.com/document/d/1srdAJUZLzMM4ViiYKQSVbSoznVkwFbn4/edit?usp=sharing&ouid=116763130250270851976&rtpof=true&sd=true)
+
 ## Backend URL empleado para desarrollo
 [BackEnd](http://backvynils-production-704a.up.railway.app/)
