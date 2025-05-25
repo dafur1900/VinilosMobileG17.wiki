@@ -33,8 +33,7 @@ Se han cumplido en su mayoría los compromisos y mejoras propuestos en el transc
 # Informe perfilamiento
 [Perfilamiento](https://drive.google.com/file/d/1KomSjmvtl7iaUjkL7wmy1H-uRiSvWM1b/view?usp=sharing)
 
-# Resultados pruebas de reconocimiento
-# y accesibilidad
+# Resultados pruebas de reconocimiento y accesibilidad
 [Reconocimiento](reconocimiento)
 
 ## Backend URL empleado para desarrollo
