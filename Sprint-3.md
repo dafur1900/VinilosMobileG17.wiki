@@ -23,7 +23,7 @@ Se han cumplido en su mayoría los compromisos y mejoras propuestos en el transc
 [Enlace a documento](https://drive.google.com/file/d/156M07DamDSUurAK-PZV9sTYAXT3dwy1L/view?usp=sharing)
 
 # Estrategia de pruebas
-[Enlace a documento](https://docs.google.com/document/d/11bEkWGoASEH0iQuZRj627Mr5o-FlWGeBsSxSEn6uGg4/edit?usp=drive_link)
+[Enlace a documento](https://drive.google.com/file/d/18GbUtEmnjsiCk0ZfGPF1JEgH-dS4cd8_/view?usp=drive_link)
 
 # Descripción pruebas
 [HU001](https://github.com/dafur1900/VinilosMobileG17/wiki/HU001)
