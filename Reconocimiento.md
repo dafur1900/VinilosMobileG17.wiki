@@ -12,6 +12,9 @@ Para realizar la ejecución de las pruebas de reconocimiento se utilizó la herr
 En primer lugar, este fue el gráfico de rastreo generado tras las pruebas, donde se muestra toda la navegación que se llevó a cabo durante las pruebas y como fue el flujo de las mismas.
 ![image](https://github.com/user-attachments/assets/4df1af82-f653-4e99-8f6b-af7ad0ec5132)
 
+## Video del funcionamiento de la aplicación
+[Vinilos](https://drive.google.com/file/d/1C_PAfc1yGk6rfDqqy89I9cEjPQ2WgNre/view?usp=sharing)
+
 ## Rendimiento del aplicativo
 Test Lab, también da un reporte de desempeño del aplicativo mientras se realizan las pruebas. A destacar podemos observar la gráfica de uso de CPU del aplicativo en la que se puede destacar que el pico más alto de consumo de CPU se vio cuando se navegó al listado de artistas, específicamente en ArtistFragment.
 ![image](https://github.com/user-attachments/assets/040f8c1f-3461-4c7d-89af-e842a1affdb7)
